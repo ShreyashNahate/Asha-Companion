@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "140184209573",
+    "firebase_url": "https://asha-df643-default-rtdb.firebaseio.com",
+    "project_id": "asha-df643",
+    "storage_bucket": "asha-df643.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140184209573:android:f25dc77f667e2ab4d5a54c",
+        "android_client_info": {
+          "package_name": "com.example.asha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCprHMce20Ghl2POs3fWrV3Yvbr7Ztpb2w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
